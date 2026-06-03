@@ -1,0 +1,16 @@
+query CartPaymentMethodsTransformRunInput {
+  cart {
+    lines {
+      merchandise {
+        __typename
+        ... on CustomProduct {
+          title
+        }
+      }
+    }
+  }
+  paymentMethods {
+    id
+    name
+  }
+}

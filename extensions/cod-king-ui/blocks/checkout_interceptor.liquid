@@ -1,0 +1,13 @@
+<script>
+  window.CodKingConfig = {{ shop.metafields.cod_king.config.value | default: 'null' }};
+</script>
+
+{% schema %}
+{
+  "name": "Checkout Interceptor",
+  "target": "body",
+  "javascript": "checkout-interceptor.js",
+  "stylesheet": "checkout-interceptor.css",
+  "settings": []
+}
+{% endschema %}
